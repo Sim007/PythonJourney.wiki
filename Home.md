@@ -1,4 +1,4 @@
-## Zen of python
+## Zen of Python
 ```
 >>> import this
 The Zen of Python, by Tim Peters
