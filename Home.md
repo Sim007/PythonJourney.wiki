@@ -34,7 +34,8 @@ I will use python as:
 - python 3.x
 - Linux and Windows
 - install libraries with pip3
-- code/edit with Visual Code
+- code/edit with Visual Code and run <pgm>.py in Visual Code terminal
+- REPL (Read Evaluate Print Loop) open with python3 command
 - use of containers
 
 ### Look at:
